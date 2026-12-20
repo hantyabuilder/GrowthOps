@@ -1,0 +1,6 @@
+{
+  "name": "GrowthOps Multi-Agent Full Marketing Team",
+  "description": "Simulasi dan eksekusi departemen pemasaran lengkap berbasis 6 agen AI spesialis (CMO, Performance Ads, SEO & Content, Funnel Copywriter, Creative Director, dan Growth Analyst) menggunakan Gemini API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
